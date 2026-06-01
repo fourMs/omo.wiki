@@ -1,6 +1,6 @@
-A **phone orchestra** for workshops and classrooms: many browsers, one URL, no server required for basic play.
+This wiki documents the code repository for [Oslo Mobile Orchestra (OMO)](https://www.uio.no/ritmo/english/research/labs/fourms/research/projects/omo/index.html), a multi–human–multi–machine approach to musicking. 
 
-**Live hub:** https://alexarje.github.io/Oslo-Mobile-Orchestra/
+**Live hub:** https://fourms.github.io/omo/
 
 ## About OMO
 
@@ -12,20 +12,9 @@ OMO treats mobile phones as **real instruments** — played together like a clar
 - Performers embrace the **digital possibilities** of the medium (sensors, synthesis, shared timing)
 - Playing together is **social** — coordination, listening, and ensemble roles matter
 
-This site is the current **browser-based instrument collection** for OMO workshops and performances. It replaces earlier PureData patches deployed via MobMuPlat with Web Audio apps that run in Safari and Chrome on participants’ own phones.
+This site is the current **browser-based collection of instruments** for OMO workshops and performances. It replaces earlier PureData patches deployed via MobMuPlat with Web Audio apps that run in Safari and Chrome on participants' own phones.
 
 New performers are welcome — see the [OMO project page](https://www.uio.no/ritmo/english/research/labs/fourms/research/projects/omo/index.html) for background, history, and contact.
-
-## What’s new (2026)
-
-- **Green Button** — swarm tones (formerly Audience; old URL redirects).
-- **Tap Bloom** — generative bloom pulses from each tap.
-- **Swarm Bloom** — evolving drones plus rhythm for ensemble play.
-- **One Shot Orchestra** — four touch zones for layered hits.
-- Hub **titles match folder names** (Title Case slugs); old instrument URLs redirect where apps were merged or removed.
-- **QR** in every app header — share a scannable link to that exact instrument.
-- **Firefly** / **Harmonizer** — acoustic ensemble sync (pulse and harmony).
-- **Bow Phone**, **Whisper Gate**, **Feedback Flute**, **Phase Distortion** — stability and boot fixes.
 
 ## Wiki pages
 
