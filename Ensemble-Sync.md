@@ -1,55 +1,52 @@
-These apps coordinate **acoustically** or via **shared URLs** — not WebRTC (yet; see [Ideas](../IDEAS.md)).
+# Ensemble sync
+
+OMO performs **without a central audio server**. Timing is social and acoustic: players listen, watch, and use a few apps that share **URLs** or **local entrainment**.
 
 ## Conductor
 
-**URL:** `apps/conductor/`
+[Conductor](https://fourms.github.io/omo/apps/conductor/) provides:
 
-1. Facilitator sets **BPM**, taps **Start 5s countdown**.
-2. Musician link is generated with `?start=<unix_ms>&bpm=<n>`.
-3. Share via built-in **QR** on the conductor page or the header **QR** in any app.
-4. Musicians open the link before “Go!” — downbeat beep at `start`.
+- Adjustable **BPM**
+- **Countdown** before a shared downbeat
+- A **shareable URL** (QR in header) so others open the same start time
 
-Best for: starting a piece together; rough tempo agreement.
+Limitation: each phone schedules locally. Expect roughly **50–100 ms** jitter between devices on the same Wi‑Fi — fine for workshops, noticeable for tight studio grid.
+
+### Facilitator flow
+
+1. Conductor sets BPM and taps **Start countdown**.
+2. Everyone with the shared link hears/ sees the same count-in.
+3. Rhythm apps (sequencers, Firefly) start on the downbeat by ear.
 
 ## Firefly
 
-**URL:** `apps/firefly/`
+[Firefly](https://fourms.github.io/omo/apps/firefly/) plays a pulse click and **listens** for onsets in the room (mic). It slowly **pulls** its internal phase toward heard attacks — firefly-style entrainment.
 
-- Each phone plays a steady **click**.
-- **Mic** listens for neighbouring clicks.
-- **Rate** and **phase** slowly adjust (PLL-style entrainment).
-- Readouts: playing BPM, lock %, phase error.
-
-Best for: rhythm circles; 10–30 phones; moderate volume inward.
-
-Tips:
-
-- Disable **Listen** if playing solo.
-- Own clicks are ignored briefly after each pulse.
+- Good for **pulse / time** roles when Conductor links are awkward.
+- Works best when players can hear neighbours' speakers.
+- Visual flash on each pulse helps silent sections.
 
 ## Harmonizer
 
-**URL:** `apps/harmonizer/`
+[Harmonizer](https://fourms.github.io/omo/apps/harmonizer/) tracks **chroma** from the mic and drives detuned drone voices.
 
-- **Mic** builds a **chroma** histogram from many spectral peaks (many phones = many partials).
-- Over time, consensus **root** and optional **major triad** emerge.
-- **Hold** the circle to play aligned sine tones.
+- Assign different roots across the drone row (**Just Equal**, **Heading Choir**, **Harmonizer**).
+- Not sample-accurate MIDI sync — harmonic **following** rather than beat clock.
 
-Best for: drone clusters; slow harmonic blending.
+## Swarm Bloom
 
-Tips:
+[Swarm Bloom](https://fourms.github.io/omo/apps/swarm-bloom/) combines evolving drones with ensemble-oriented rhythm — mic and group behaviour; use sparingly with large groups.
 
-- Chroma bar graph shows group tonality.
-- Avoid covering the mic while holding.
+## Kaoss Pad & sequencers
 
-## What sync does *not* do
+**Kaoss Pad** (Lead / Beat programs) and grid sequencers (**Drum Sequencer**, **Circular Drum**, **Euclidean Rings**) run on **local clocks**. Align by:
 
-- Sample-accurate DAW sync across devices.
-- Guaranteed lock in noisy rooms or with in-app browsers.
-- Replace Conductor for first downbeat — use both: Conductor to start, Firefly to drift together.
+- Starting on Conductor downbeat, or
+- Muting until the facilitator cues a layer.
 
-## Conductor + Firefly combo
+## What we do not ship (yet)
 
-1. Conductor starts piece at 96 BPM.
-2. Switch half the group to **Firefly** at 96 BPM starting BPM.
-3. Room maintains pulse after downbeat without a metronome leader.
+- No WebRTC room or NTP clock in the current repo.
+- No Ableton Link — all sync is acoustic / URL-based.
+
+For workshop planning, see [Workshop guide](Workshop-Guide) → Ensemble (15 min).
