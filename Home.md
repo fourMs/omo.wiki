@@ -1,7 +1,7 @@
 This wiki documents the code repository for [Oslo Mobile Orchestra (OMO)](https://www.uio.no/ritmo/english/research/labs/fourms/research/projects/omo/index.html), a multi–human–multi–machine approach to musicking. 
 
 - Live hub: https://fourms.github.io/omo/
-- Repo: https://github.com/alexarje/Oslo-Mobile-Orchestra
+- Repo: https://github.com/fourms/omo/
 
 
 ## About OMO
