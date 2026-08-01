@@ -1,105 +1,118 @@
-Live links use the [GitHub Pages site](https://alexarje.github.io/Oslo-Mobile-Orchestra/) (same paths as the repo).
-Instrument titles match folder names (Title Case slugs under `apps/`).
+# App catalog
+
+Live links use the [GitHub Pages site](https://fourms.github.io/omo/) (same paths as the repo).
+
+**56 apps** on the hub — source of truth: `shared/hub-catalog.js`. Folder names under `apps/` are kebab-case; titles are Title Case.
+
+| Section | Count |
+|---------|------:|
+| Rhythm | 10 |
+| Drones & filters | 11 |
+| Melody | 8 |
+| Synthesis | 12 |
+| Texture | 11 |
+| AI & learning | 4 |
+
+## Playing surfaces
+
+| Pattern | Examples |
+|---------|----------|
+| Full pad / X–Y | Kaoss Pad, FM Touch, Pinch Bass |
+| Centre record button | Sampler, Scrub Tape, Wind Bottle, Vocoder Choir |
+| Hold pad | Shepard Glide, many drones |
+| Keyboard / sequencer | Piano, Markov Melody, drum sequencers |
 
 ## Rhythm
 
 | App | Synth / role | Sensors |
 |-----|--------------|---------|
-| [Conductor](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/conductor/) | Ensemble click | Touch · shared URL |
-| [Part](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/part/) | Routing only | QR · touch |
-| [Drumkit](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/drumkit/) | Drum synthesis | Touch |
-| [Drum Sequencer](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/drum-sequencer/) | Step sequencer | Touch |
-| [Circular Drum](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/circular-drum/) | Ring sequencer | Touch |
-| [Firefly](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/firefly/) | Pulse click | Mic · touch |
-| [Delay Throw](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/delay-throw/) | Delay feedback | Touch · tilt |
-| [Euclidean Rings](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/euclidean-rings/) | Euclidean rings | Touch |
-| [Lsystem Groove](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/lsystem-groove/) | L-system rewrite | Touch |
-| [Pocket Metronome](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/pocket-metronome/) | Pulse + duck | Accel · touch |
-| [Clap Architect](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/clap-architect/) | Learned kit | Mic · touch |
-| [Shadow Sequencer](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/shadow-sequencer/) | 8-step mask | Camera · touch |
-| [Torch Pulse](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/torch-pulse/) | Click + flash | Camera · touch |
-| [One Shot Orchestra](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/one-shot-orchestra/) | Multi-zone | Touch zones |
+| [Circular Drum](https://fourms.github.io/omo/apps/circular-drum/) | Ring sequencer | Touch |
+| [Clap Architect](https://fourms.github.io/omo/apps/clap-architect/) | Learned kit | Mic · touch |
+| [Conductor](https://fourms.github.io/omo/apps/conductor/) | Ensemble click | Touch · shared URL |
+| [Delay Throw](https://fourms.github.io/omo/apps/delay-throw/) | Delay feedback | Touch · tilt |
+| [Drum Sequencer](https://fourms.github.io/omo/apps/drum-sequencer/) | Step sequencer | Touch |
+| [Drumkit](https://fourms.github.io/omo/apps/drumkit/) | Drum synthesis | Touch |
+| [Euclidean Rings](https://fourms.github.io/omo/apps/euclidean-rings/) | Euclidean rings | Touch |
+| [Firefly](https://fourms.github.io/omo/apps/firefly/) | Pulse click | Mic · touch |
+| [L-System Groove](https://fourms.github.io/omo/apps/lsystem-groove/) | L-system rewrite | Touch |
+| [Shadow Sequencer](https://fourms.github.io/omo/apps/shadow-sequencer/) | 8-step mask | Camera · touch |
 
 ## Drones & filters
 
 | App | Synth / role | Sensors |
 |-----|--------------|---------|
-| [Green Button](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/green-button/) | Swarm tones | Touch · motion |
-| [Drone Choir](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/drone-choir/) | Detuned sines | Touch |
-| [Sound Saber](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/sound-saber/) | Pulse · delay · ring | Touch · motion |
-| [Motion Wah](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/motion-wah/) | Bandpass wah | Touch · motion |
-| [Compass Wah](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/compass-wah/) | Compass filter | Touch · compass · tilt |
-| [Harmonizer](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/harmonizer/) | Chroma drones | Mic · touch |
-| [Shepard Glide](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/shepard-glide/) | Shepard tone | Touch · tilt |
-| [Pitch Hive](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/pitch-hive/) | Additive chord | Mic · touch |
-| [Shake Filter](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/shake-filter/) | Subtractive | Motion · touch |
-| [Flat Edge](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/flat-edge/) | Gated drone | Tilt · touch |
-| [Heading Choir](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/heading-choir/) | Detuned pans | Compass · touch |
-| [Altitude Wind](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/altitude-wind/) | Filtered noise | Barometer · touch |
-| [Swarm Bloom](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/swarm-bloom/) | Evo drones + rhythm | Mic · ensemble |
+| [Compass Wah](https://fourms.github.io/omo/apps/compass-wah/) | Compass filter | Touch · compass · tilt |
+| [Flat Edge](https://fourms.github.io/omo/apps/flat-edge/) | Gated drone | Tilt · touch |
+| [Green Button](https://fourms.github.io/omo/apps/green-button/) | Swarm tones | Touch · motion |
+| [Harmonizer](https://fourms.github.io/omo/apps/harmonizer/) | Chroma drones | Mic · touch |
+| [Heading Choir](https://fourms.github.io/omo/apps/heading-choir/) | Detuned pans | Compass · touch |
+| [Just Equal](https://fourms.github.io/omo/apps/just-equal/) | Detuned sines | Touch |
+| [Motion Trump](https://fourms.github.io/omo/apps/motion-wah/) | Bandpass wah | Touch · motion |
+| [Shake Filter](https://fourms.github.io/omo/apps/shake-filter/) | Subtractive | Motion · touch |
+| [Shepard Glide](https://fourms.github.io/omo/apps/shepard-glide/) | Shepard tone | Touch · tilt |
+| [Sound Saber](https://fourms.github.io/omo/apps/sound-saber/) | Pulse · delay · ring | Touch · motion |
+| [Swarm Bloom](https://fourms.github.io/omo/apps/swarm-bloom/) | Evo drones + rhythm | Mic · ensemble |
 
 ## Melody
 
 | App | Synth / role | Sensors |
 |-----|--------------|---------|
-| [Piano](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/piano/) | Keyboard tones | Touch |
-| [Synth Pad](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/synth-pad/) | Subtractive pad | Touch |
-| [Mic Theremin](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/mic-theremin/) | Pitch-tracked sine | Mic · touch |
-| [Flute Blow](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/flute-blow/) | Breath tone | Mic · touch |
-| [Tilt Harp](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/tilt-harp/) | Plucked harp | Touch · tilt |
-| [Bow Phone](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/bow-phone/) | Bowed string | Touch · camera |
-| [Markov Melody](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/markov-melody/) | 2nd-order Markov | Touch · keyboard |
-| [Tilt Doppler](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/tilt-doppler/) | Pitch glide | Tilt · touch |
-| [Feedback Flute](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/feedback-flute/) | Resonant bandpass | Mic · touch |
-| [Bowed Waveguide](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/bowed-waveguide/) | Continuous KS | Touch drag |
+| [Bow Phone](https://fourms.github.io/omo/apps/bow-phone/) | Bowed string | Touch · camera |
+| [Bowed Waveguide](https://fourms.github.io/omo/apps/bowed-waveguide/) | Continuous KS | Touch drag |
+| [Flute Blow](https://fourms.github.io/omo/apps/flute-blow/) | Breath tone | Mic · touch |
+| [Kaoss Pad](https://fourms.github.io/omo/apps/kaoss-pad/) | XY loop synth | Touch pad |
+| [Markov Melody](https://fourms.github.io/omo/apps/markov-melody/) | 2nd-order Markov | Touch · keyboard |
+| [Mic Theremin](https://fourms.github.io/omo/apps/mic-theremin/) | Pitch-tracked sine | Mic · touch |
+| [Piano](https://fourms.github.io/omo/apps/piano/) | Keyboard tones | Touch |
+| [Tilt Harp](https://fourms.github.io/omo/apps/tilt-harp/) | Plucked harp | Touch · tilt |
 
 ## Synthesis
 
 | App | Synth / role | Sensors |
 |-----|--------------|---------|
-| [Fm Touch](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/fm-touch/) | 2-op FM · finger or tilt | Touch · tilt |
-| [Fm Matrix](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/fm-matrix/) | FM matrix | Touch |
-| [Ks String](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/ks-string/) | KS · stage or pocket | Touch · tilt |
-| [Additive Bells](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/additive-bells/) | Additive partials | Touch · motion |
-| [Filter Ladder](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/filter-ladder/) | Ladder lowpass | Touch · tilt |
-| [Ring Mod Gong](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/ring-mod-gong/) | Ring modulation | Touch |
-| [Gravity Bounce](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/gravity-bounce/) | KS impact | Accel · touch |
-| [Pinch Bass](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/pinch-bass/) | Subtractive bass | Pinch · XY |
-| [Edge Strum](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/edge-strum/) | KS harmonics | Touch position |
-| [Am Radio](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/am-radio/) | AM sidebands | Mic · touch |
-| [Phase Distortion](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/phase-distortion/) | Phase distortion | Multi-touch |
-| [Supersaw Stack](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/supersaw-stack/) | Saws or spin timbre | Gyro · touch |
-| [Dual KS Harp](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/dual-ks-harp/) | Dual KS | Multi-touch |
-| [Pluck Bowl](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/pluck-bowl/) | Resonant burst | Touch position |
+| [Additive Bells](https://fourms.github.io/omo/apps/additive-bells/) | Additive partials | Touch · motion |
+| [Am Radio](https://fourms.github.io/omo/apps/am-radio/) | AM sidebands | Mic · touch |
+| [Edge Strum](https://fourms.github.io/omo/apps/edge-strum/) | KS harmonics | Touch position |
+| [Filter Ladder](https://fourms.github.io/omo/apps/filter-ladder/) | Ladder lowpass | Touch · tilt |
+| [FM Matrix](https://fourms.github.io/omo/apps/fm-matrix/) | FM matrix | Touch |
+| [FM Touch](https://fourms.github.io/omo/apps/fm-touch/) | 2-op FM · finger or tilt | Touch · tilt |
+| [KS String](https://fourms.github.io/omo/apps/ks-string/) | KS · stage or pocket | Touch · tilt |
+| [Phase Distortion](https://fourms.github.io/omo/apps/phase-distortion/) | Phase distortion | Multi-touch |
+| [Pinch Bass](https://fourms.github.io/omo/apps/pinch-bass/) | Subtractive bass | Pinch · XY |
+| [Pluck Bowl](https://fourms.github.io/omo/apps/pluck-bowl/) | KS + LFO layers | Touch position |
+| [Ring Mod Gong](https://fourms.github.io/omo/apps/ring-mod-gong/) | Ring modulation | Touch |
+| [Supersaw Stack](https://fourms.github.io/omo/apps/supersaw-stack/) | Saws or spin timbre | Gyro · touch |
 
 ## Texture
 
 | App | Synth / role | Sensors |
 |-----|--------------|---------|
-| [Sampler](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/sampler/) | Sample playback | Mic · touch · tilt |
-| [Granular Tilt](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/granular-tilt/) | Granular cloud | Touch · tilt · mic |
-| [Spectral Freeze](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/spectral-freeze/) | FFT partials | Mic · touch |
-| [Tap Bloom](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/tap-bloom/) | Generative blooms | Touch |
-| [Wavetable Scan](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/wavetable-scan/) | Wavetable morph | Touch |
-| [Video Sonifier](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/video-sonifier/) | Camera → sound | Camera |
-| [Chaos Attractor](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/chaos-attractor/) | Chaotic subtractive | Touch · motion |
-| [Bit Crush Pad](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/bit-crush-pad/) | Bit crush | Touch · motion · network |
-| [Feedback Matrix](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/feedback-matrix/) | Feedback delays | Touch · gyro |
-| [Room Reverb Send](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/room-reverb-send/) | Convolver wet | Mic · touch |
-| [Whisper Gate](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/whisper-gate/) | Formant noise | Mic · touch |
-| [Wind Bottle](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/wind-bottle/) | Noise resonator | Tilt · touch |
-| [Scrub Tape](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/scrub-tape/) | Buffer scrub | Touch drag |
-| [Vocoder Choir](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/vocoder-choir/) | Band vocoder | Mic · tilt |
+| [Chaos Attractor](https://fourms.github.io/omo/apps/chaos-attractor/) | Chaotic subtractive | Touch · motion |
+| [Granular Tilt](https://fourms.github.io/omo/apps/granular-tilt/) | Granular cloud | Touch · tilt · mic |
+| [Room Reverb Send](https://fourms.github.io/omo/apps/room-reverb-send/) | Convolver wet | Mic · touch |
+| [Sampler](https://fourms.github.io/omo/apps/sampler/) | Sample playback | Mic · touch · tilt |
+| [Scrub Tape](https://fourms.github.io/omo/apps/scrub-tape/) | Buffer scrub | Mic · tape ribbon |
+| [Spectral Freeze](https://fourms.github.io/omo/apps/spectral-freeze/) | FFT partials | Mic · touch |
+| [Tap Bloom](https://fourms.github.io/omo/apps/tap-bloom/) | Generative blooms | Touch |
+| [Video Sonifier](https://fourms.github.io/omo/apps/video-sonifier/) | Camera → sound | Camera |
+| [Vocoder Choir](https://fourms.github.io/omo/apps/vocoder-choir/) | Band vocoder | Mic · tilt · touch |
+| [Wavetable Scan](https://fourms.github.io/omo/apps/wavetable-scan/) | Wavetable morph | Touch |
+| [Wind Bottle](https://fourms.github.io/omo/apps/wind-bottle/) | Noise resonator | Tilt · touch |
 
 ## AI & learning
 
 | App | Synth / role | Sensors |
 |-----|--------------|---------|
-| [Evo Drumkit](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/evo-drumkit/) | Evolving drums | Touch · mic |
-| [Hum Clap](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/hum-clap/) | k-NN classifier | Mic |
-| [Train Shake](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/train-shake/) | ML gesture map | Motion |
-| [Gesture Regression](https://alexarje.github.io/Oslo-Mobile-Orchestra/apps/gesture-regression/) | ML → filter | Motion · touch |
+| [Evo Drumkit](https://fourms.github.io/omo/apps/evo-drumkit/) | Evolving drums | Touch · mic |
+| [Gesture Regression](https://fourms.github.io/omo/apps/gesture-regression/) | ML → filter | Motion · touch |
+| [Hum Clap](https://fourms.github.io/omo/apps/hum-clap/) | k-NN classifier | Mic |
+| [Train Shake](https://fourms.github.io/omo/apps/train-shake/) | ML gesture map | Motion |
 
-## Removed apps
+## URL notes
 
-Some older experiments redirect to the hub (`index.html` stub). Examples: Light Theremin, Grain Rain, Live Loop Slicer, IR Cathedral, Hard Sync Lead, Haptic Click, Geo Drone. Audience redirects to Green Button (`apps/green-button/`).
+- **Motion Trump** → `apps/motion-wah/`
+- **KS String** → `apps/ks-string/` (older `ks-pluck` redirects)
+
+## Retired from hub
+
+Removed or stubbed experiments include One Shot Orchestra, Part, Pitch Hive, Pocket Metronome, Synth Pad, Tilt Doppler, Torch Pulse, Whisper Gate. Older stubs (Light Theremin, Grain Rain, etc.) redirect to the hub. See [Ideas](https://github.com/fourMs/omo/blob/main/docs/IDEAS.md) in the repo.

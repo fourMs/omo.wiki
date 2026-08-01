@@ -1,46 +1,56 @@
+# Browsers & hardware
+
+OMO apps use the **Web Audio API** and browser sensor APIs. There is no native app store build — performance depends on the browser and OS.
+
 ## Recommended browsers
 
-| Platform | Use | Avoid |
-|----------|-----|--------|
-| iPhone / iPad | Safari | In-app browsers (Instagram, Mail, etc.) |
-| Android | Chrome | Old bundled “Internet” browsers |
+| Platform | Browser | Notes |
+|----------|---------|--------|
+| iPhone / iPad | **Safari** | Best Web Audio + motion unlock flow |
+| Android | **Chrome** | Stable mic and motion |
+| Desktop (testing) | Chrome / Firefox / Safari | Useful for development; not typical on stage |
 
-Chrome/Firefox/Edge on iOS use WebKit — behaviour is similar to Safari.
+**Avoid in-app browsers** (Instagram, Messenger, email). Use **Open in Safari/Chrome** from the share sheet.
 
-## Permissions
+## Audio unlock (iOS)
 
-| Permission | Used by |
-|------------|---------|
-| Microphone | Flute, Theremin, Sampler, ML apps, Firefly, Harmonizer, Evo (count-in only) |
-| Camera | Bow Phone, Video Sonifier |
-| Motion & orientation | Tilt apps, Compass Wah, bells, granular, etc. |
+1. Tap **Audio on** in the header after the page loads.
+2. Touch the play surface once if oscillators stay silent.
+3. Disable the hardware mute switch; set media volume to **≥ 70%**.
+4. **Add to Home Screen** for a more stable full-screen session (optional PWA).
 
-On iOS 13+, motion/orientation often needs an explicit allow after a user gesture.
+## Sensors
 
-## Audio unlock
+| Sensor | Typical use | iOS Safari | Android Chrome |
+|--------|-------------|------------|----------------|
+| Touch / multi-touch | All instruments | Yes | Yes |
+| Microphone | Firefly, Harmonizer, ML apps | Prompt | Prompt |
+| Device motion (tilt) | Motion Trump, Shepard, granular | After gesture + permission | Usually yes |
+| Compass | Compass Wah, Heading Choir | Yes (permission) | Varies |
+| Camera | Shadow Sequencer, Video Sonifier, Bow Phone | Prompt | Prompt |
 
-Web Audio on iOS starts suspended until the user taps. Every app provides Audio on in the header; many also unlock on first pad tap.
+Run **[Device support](https://fourms.github.io/omo/support.html)** before a workshop to see which APIs this device exposes.
 
-## Volume & feedback
+### Motion permission (iOS 13+)
 
-- iPhone: turn silent mode off (hardware switch).
-- Workshop: ~70% system volume is a good default.
-- Harmonizer / Firefly: reduce own speaker volume or use headphones to avoid mic locking to yourself.
+Motion often stays flat until the user interacts and grants access. In workshops:
 
-## PWA / offline
+1. Open any motion app.
+2. Tap the pad, then allow motion when prompted.
+3. If still flat: Settings → Safari → **Motion & Orientation** → allow.
 
-- Add to Home Screen (iOS Share menu, Android install prompt) for full-screen.
-- Service worker caches hub, shared JS/CSS, and core modules — not every app binary is offline.
+## Volume & acoustics
 
-## Sensor summary
+- Phones are the **only** loudspeakers in typical OMO rules — position bodies so listeners hear the ensemble, not only their own speaker.
+- In noisy rooms, favour drones and sequencers over quiet mic-tracking apps.
+- **Firefly** and **Conductor** work best when the group can hear each other's pulses.
 
-| Sensor | Android (Chrome) | iPhone (Safari) |
-|--------|------------------|-----------------|
-| Web Audio | Good | Unlock on tap |
-| Accelerometer | Usually automatic | Tap to allow |
-| Compass heading | Often available | iOS 13+ permission |
-| Camera / mic | Prompt | Prompt |
+## Offline use
 
-## Larger UI
+The site registers a **service worker** (`sw.js`) that caches the hub, shared scripts, and core assets. After one online visit, many apps work offline; new app versions bump the cache name (e.g. `omo-v98`) — reload once if behaviour looks stale.
 
-On the hub, enable Larger UI for bigger touch targets (`html.omo-a11y`).
+## Hardware quirks
+
+- **Motion Trump** folder: `apps/motion-wah/` (title on hub: Motion Trump).
+- Older **KS Pluck** URLs redirect to **KS String**.
+- Retired hub apps may still exist as redirect stubs — see [App catalog](App-Catalog) → Retired.
