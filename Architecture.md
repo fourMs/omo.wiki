@@ -1,4 +1,4 @@
-Static site on **GitHub Pages** — no backend required for performance.
+Static site on GitHub Pages — no backend required for performance.
 
 ## Layout
 
@@ -14,7 +14,7 @@ sw.js               Service worker cache (versioned)
 
 | Module | Role |
 |--------|------|
-| `app.js` | Learn panel, Audio on/off, **QR share**, status helpers |
+| `app.js` | Learn panel, Audio on/off, QR share, status helpers |
 | `audio.js` | AudioContext unlock, master bus, mic stream |
 | `sensors.js` | Motion / orientation with iOS permission flow |
 | `drum-sounds.js` | Synthesized kicks, snares, hats |

@@ -1,5 +1,5 @@
 Live links use the [GitHub Pages site](https://alexarje.github.io/Oslo-Mobile-Orchestra/) (same paths as the repo).
-Instrument **titles match folder names** (Title Case slugs under `apps/`).
+Instrument titles match folder names (Title Case slugs under `apps/`).
 
 ## Rhythm
 
@@ -102,4 +102,4 @@ Instrument **titles match folder names** (Title Case slugs under `apps/`).
 
 ## Removed apps
 
-Some older experiments redirect to the hub (`index.html` stub). Examples: Light Theremin, Grain Rain, Live Loop Slicer, IR Cathedral, Hard Sync Lead, Haptic Click, Geo Drone. **Audience** redirects to **Green Button** (`apps/green-button/`).
+Some older experiments redirect to the hub (`index.html` stub). Examples: Light Theremin, Grain Rain, Live Loop Slicer, IR Cathedral, Hard Sync Lead, Haptic Click, Geo Drone. Audience redirects to Green Button (`apps/green-button/`).
