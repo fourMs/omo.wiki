@@ -2,7 +2,7 @@
 
 Live links use the [GitHub Pages site](https://fourms.github.io/omo/) (same paths as the repo).
 
-**56 apps** on the hub — source of truth: `shared/hub-catalog.js`. Folder names under `apps/` are kebab-case; titles are Title Case.
+56 apps on the hub — source of truth: `shared/hub-catalog.js`. Folder names under `apps/` are kebab-case; titles are Title Case.
 
 | Section | Count |
 |---------|------:|
@@ -110,8 +110,8 @@ Live links use the [GitHub Pages site](https://fourms.github.io/omo/) (same path
 
 ## URL notes
 
-- **Motion Trump** → `apps/motion-wah/`
-- **KS String** → `apps/ks-string/` (older `ks-pluck` redirects)
+- Motion Trump → `apps/motion-wah/`
+- KS String → `apps/ks-string/` (older `ks-pluck` redirects)
 
 ## Retired from hub
 
