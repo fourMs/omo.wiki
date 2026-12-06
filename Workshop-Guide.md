@@ -69,7 +69,7 @@ One phone on [Shepard Glide](https://fourms.github.io/omo/apps/shepard-glide/) o
 | 30 min | ML ethics | Train Shake + Hum Clap | Compare k-NN on motion vs audio features |
 | 30 min | Standstill session | Standstill + Micromotion | Inverse instruments; see Micromotion & Sonification |
 
-## Suggested role map (49 apps)
+## Suggested role map (50 apps)
 
 | Role | Good starting apps |
 |------|-------------------|
