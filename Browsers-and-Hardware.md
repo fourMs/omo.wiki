@@ -1,6 +1,4 @@
-# Browsers & hardware
-
-OMO apps use the Web Audio API and browser sensor APIs. There is no native app store build; performance depends on the browser and OS.
+OMO apps use the Web Audio API and browser sensor APIs. There is no native app store build, so performance depends on the browser and OS.
 
 ## Recommended browsers
 
@@ -16,7 +14,7 @@ Avoid in-app browsers (Instagram, Messenger, email). Use Open in Safari/Chrome f
 
 1. Tap Audio on in the header after the page loads.
 2. Touch the play surface once if oscillators stay silent.
-3. Disable the hardware mute switch; set media volume to ≥ 70%.
+3. Disable the hardware mute switch and set media volume to ≥ 70%.
 4. Add to Home Screen for a more stable full-screen session (optional PWA).
 
 ## Sensors
@@ -33,19 +31,19 @@ Run [Device support](https://fourms.github.io/omo/support.html) before a worksho
 
 ### Motion permission (iPhone and iPad)
 
-iOS only exposes motion sensors after an explicit tap and an Allow in a per-site dialog. On current iOS there is no motion toggle in Settings; everything happens in that dialog.
+iOS only exposes motion sensors after an explicit tap and an Allow in a per-site dialog. Current iOS has no motion toggle in Settings, so everything happens in that dialog.
 
-1. Open the app in Safari itself, not inside Instagram, Messenger, or an e-mail app. In-app browsers often never show the dialog; use Open in Safari from the share sheet.
+1. Open the app in Safari itself, not inside Instagram, Messenger, or an e-mail app. In-app browsers often never show the dialog, so use Open in Safari from the share sheet.
 2. Tap the play surface once. Safari asks: "fourms.github.io" Would Like to Access Motion and Orientation.
-3. Tap Allow. The app then calibrates; hold the phone still until it finishes.
+3. Tap Allow. The app then calibrates, so hold the phone still until it finishes.
 
 If the dialog never appears, or someone tapped Cancel:
 
-- Reload the page (pull down, or the reload button) and tap the surface again. Safari refuses to re-ask until the page is reloaded — this is the fix for nearly every stuck phone in a workshop.
+- Reload the page (pull down, or the reload button) and tap the surface again. Safari refuses to re-ask until the page is reloaded, and this fixes nearly every stuck phone in a workshop.
 - Still nothing: close the tab completely and open the link fresh, for example by scanning the QR code again.
-- Chrome and Firefox on iOS run on Safari's engine, so the same steps apply; if they misbehave, plain Safari is the reliable path.
+- Chrome and Firefox on iOS run on Safari's engine, so the same steps apply. If they misbehave, plain Safari is the reliable path.
 - Lockdown Mode (Settings → Privacy & Security) blocks browser motion sensors entirely.
-- Very old devices (iOS 12) have no dialog; there, enable Settings → Safari → Motion & Orientation Access.
+- Very old devices (iOS 12) have no dialog. On those, enable Settings → Safari → Motion & Orientation Access.
 
 ## Volume & acoustics
 
@@ -55,7 +53,7 @@ If the dialog never appears, or someone tapped Cancel:
 
 ## Offline use
 
-The site registers a service worker (`sw.js`) that caches the hub, shared scripts, and core assets. After one online visit, many apps work offline; new app versions bump the cache name (e.g. `omo-v98`); reload once if behaviour looks stale.
+The site registers a service worker (`sw.js`) that caches the hub, shared scripts, and core assets. After one online visit, many apps work offline. New app versions bump the cache name (e.g. `omo-v98`), so reload once if behaviour looks stale.
 
 ## Hardware quirks
 

@@ -1,6 +1,4 @@
-# Workshop guide
-
-Facilitator notes for a 45-minute OMO session with phones only. Shorter checklist in the repo: [`docs/WORKSHOP-GUIDE.md`](https://github.com/fourMs/omo/blob/main/docs/WORKSHOP-GUIDE.md).
+The facilitator script runs a 45-minute OMO session with phones only. A shorter checklist is in the repo: [`docs/WORKSHOP-GUIDE.md`](https://github.com/fourMs/omo/blob/main/docs/WORKSHOP-GUIDE.md).
 
 ## Goals
 
@@ -11,7 +9,7 @@ Facilitator notes for a 45-minute OMO session with phones only. Shorter checklis
 ## Before the room (15 min)
 
 1. Test Wi‑Fi or mobile hotspot; everyone opens [fourms.github.io/omo/](https://fourms.github.io/omo/).
-2. Browsers: iPhone/iPad → Safari; Android → Chrome. Avoid in-app browsers; use “Open in browser”.
+2. Browsers: iPhone/iPad → Safari; Android → Chrome. Avoid in-app browsers and use “Open in browser”.
 3. Conductor phone: full volume, Do Not Disturb on.
 4. Optional: filter the hub by section (`?section=rhythm`, etc.) or pre-assign rows (drones / rhythm / melody).
 5. Run through [Device support](https://fourms.github.io/omo/support.html) on one phone; allow motion when Test motion is tapped.
@@ -25,9 +23,9 @@ Open hub → [Piano](https://fourms.github.io/omo/apps/piano/) (or [Kaoss Pad](h
 
 ### Sensors (10 min)
 
-[Motion Filter](https://fourms.github.io/omo/apps/motion-filter/): “Tilt = vowel.” Conductor points up/down; group sweeps together without looking at screens. Switch the mapping (Tilt · Shake · Ladder · Flat) and repeat: same synth, new instrument.
+[Motion Filter](https://fourms.github.io/omo/apps/motion-filter/): “Tilt = vowel.” Conductor points up/down, and the group sweeps together without looking at screens. Switch the mapping (Tilt · Shake · Ladder · Flat) and repeat: same synth, new instrument.
 
-[Shepard Glide](https://fourms.github.io/omo/apps/shepard-glide/): hold the pad; tilt controls rise/fall speed. Discuss endless glide vs stepped melody. If tone stops while held, reload (service worker update) and keep finger on the pad centre.
+[Shepard Glide](https://fourms.github.io/omo/apps/shepard-glide/): hold the pad, and tilt controls rise/fall speed. Discuss endless glide vs stepped melody. If the tone stops while held, reload (service worker update) and keep a finger on the pad centre.
 
 ### Texture & sampling (5 min, optional)
 
@@ -39,7 +37,7 @@ Open hub → [Piano](https://fourms.github.io/omo/apps/piano/) (or [Kaoss Pad](h
 
 ### Stillness (optional, 10 min)
 
-[Standstill](https://fourms.github.io/omo/apps/standstill/): everyone holds the phone to the chest and stands still; sound blooms with stillness and any movement silences it. Run one 3-minute Championship heat. [Micromotion](https://fourms.github.io/omo/apps/micromotion/) splits what remains into sway, tremor, and rotation lanes. Full script and background: [Micromotion & Sonification](https://github.com/fourMs/omo/wiki/Micromotion-and-Sonification).
+[Standstill](https://fourms.github.io/omo/apps/standstill/): everyone holds the phone to the chest and stands still. Sound blooms with stillness and any movement silences it. Run one 3-minute Championship heat. [Micromotion](https://fourms.github.io/omo/apps/micromotion/) splits what remains into sway, tremor, and rotation lanes. Full script and background: [Micromotion & Sonification](https://github.com/fourMs/omo/wiki/Micromotion-and-Sonification).
 
 ### AI (10 min)
 
@@ -90,9 +88,9 @@ Full tables: [App catalog](App-Catalog).
 
 ## Accessibility
 
-- Large touch targets; centre record buttons are ~5 cm on most phones.
+- Touch targets are large, and centre record buttons are ~5 cm on most phones.
 - [Train & Shake](https://fourms.github.io/omo/apps/train-shake/) classes can be relabelled (e.g. phone low / mid / high).
-- Sequencers and live readouts give visual feedback; Firefly flashes on pulse.
+- Sequencers and live readouts give visual feedback, and Firefly flashes on pulse.
 
 ## Troubleshooting
 

@@ -1,5 +1,3 @@
-# Ensemble sync
-
 OMO performs without a central audio server. Timing is social and acoustic: players listen, watch, and use a few apps that share URLs or local entrainment.
 
 ## Conductor
@@ -10,17 +8,17 @@ OMO performs without a central audio server. Timing is social and acoustic: play
 - Countdown before a shared downbeat
 - A shareable URL (QR in header) so others open the same start time
 
-Limitation: each phone schedules locally. Expect roughly 50–100 ms jitter between devices on the same Wi‑Fi: fine for workshops, noticeable for tight studio grid.
+Each phone schedules locally, so expect roughly 50–100 ms jitter between devices on the same Wi‑Fi. That is fine for workshops but noticeable on a tight studio grid.
 
 ### Facilitator flow
 
 1. Conductor sets BPM and taps Start countdown.
-2. Everyone with the shared link hears/ sees the same count-in.
+2. Everyone with the shared link hears and sees the same count-in.
 3. Rhythm apps (sequencers, Firefly) start on the downbeat by ear.
 
 ## Firefly
 
-[Firefly](https://fourms.github.io/omo/apps/firefly/) plays a pulse click and listens for onsets in the room (mic). It slowly pulls its internal phase toward heard attacks, firefly-style entrainment.
+[Firefly](https://fourms.github.io/omo/apps/firefly/) plays a pulse click and listens for onsets in the room (mic). It slowly pulls its internal phase towards heard attacks, in firefly-style entrainment.
 
 - Good for pulse / time roles when Conductor links are awkward.
 - Works best when players can hear neighbours' speakers.
@@ -35,7 +33,7 @@ Limitation: each phone schedules locally. Expect roughly 50–100 ms jitter betw
 
 ## Swarm Bloom
 
-[Swarm Bloom](https://fourms.github.io/omo/apps/swarm-bloom/) combines evolving drones with ensemble-oriented rhythm (mic and group behaviour); use sparingly with large groups.
+[Swarm Bloom](https://fourms.github.io/omo/apps/swarm-bloom/) combines evolving drones with ensemble-oriented rhythm (mic and group behaviour). Use it sparingly with large groups.
 
 ## Kaoss Pad & sequencers
 

@@ -1,5 +1,3 @@
-# App catalog
-
 Live links use the [GitHub Pages site](https://fourms.github.io/omo/) (same paths as the repo).
 
 50 apps on the hub. Source of truth: `shared/hub-catalog.js`; this file is generated from it by `scripts/generate-wiki.mjs`. Folder names under `apps/` are kebab-case; titles are Title Case.

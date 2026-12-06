@@ -1,6 +1,4 @@
-# Architecture
-
-Overview of how the [fourMs/omo](https://github.com/fourMs/omo) repository is organized.
+The [fourMs/omo](https://github.com/fourMs/omo) repository is organised as follows.
 
 ## Layout
 
@@ -18,13 +16,13 @@ Each instrument is a static page: HTML shell, `shared/app.js` for header (Learn,
 
 ## Hub catalog
 
-`shared/hub-catalog.js` exports `HUB_APPS`: title, section, synthesis blurb, sensors, and `href`. The hub, wiki [App catalog](App-Catalog), and `docs/CATALOG.md` should stay aligned; regenerate wiki tables with:
+`shared/hub-catalog.js` exports `HUB_APPS`: title, section, synthesis blurb, sensors, and `href`. The hub, wiki [App catalog](App-Catalog), and `docs/CATALOG.md` should stay aligned. Regenerate the wiki tables with:
 
 ```bash
 node scripts/generate-wiki.mjs
 ```
 
-Title Case names can be synced from folder slugs:
+To sync Title Case names from folder slugs:
 
 ```bash
 node scripts/sync-titles-from-slugs.mjs
@@ -60,7 +58,7 @@ Many apps use `body.app-shell` and put live readouts in `control-row` (not hidde
 - `sw.js`: `CACHE = "omo-vNN"`; bump when shared assets or hub logic change
 - Install path: Safari / Chrome → Add to Home Screen
 
-Cached assets include hub, `support.html`, and common `shared/*` modules, not every app bundle. First visit to an app still fetches that app's `index.html` and `app.js`; repeat visits benefit from browser cache + SW.
+Cached assets include hub, `support.html`, and common `shared/*` modules, not every app bundle. The first visit to an app still fetches that app's `index.html` and `app.js`, and repeat visits benefit from browser cache + SW.
 
 ## Deployment
 
